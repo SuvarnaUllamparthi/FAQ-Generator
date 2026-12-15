@@ -1,0 +1,6 @@
+{
+  "name": "FAQGen AI – Automatic FAQ Generator",
+  "description": "Transform documents and text into high-quality, ranked Frequently Asked Questions using advanced NLP preprocessing and transformer-based generative AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
